@@ -145,6 +145,7 @@
   figure.shot .frame.img img { height: auto; }
   .shots.three { grid-template-columns: repeat(3, 1fr); gap: 12px; }
   .shots.one { grid-template-columns: minmax(0, 300px); justify-content: center; }
+  .shots.two { grid-template-columns: repeat(2, minmax(0, 260px)); justify-content: center; gap: 12px; }
   #aiphone .shot { position: relative; z-index: 41; }
   .logo-row { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 6px; }
   .logo-row .logo { width: 132px; flex: none; background: #fff; background-clip: padding-box;
@@ -388,16 +389,18 @@
     <div class="block">
       <h3>つくっているもの</h3>
       <ul>
-        <li>カレンダーの予定を日ごとに表示</li>
-        <li>予定にタグを付けると、それに合わせた持ち物リストが出る</li>
+        <li>カレンダーの予定を自動的に集める</li>
+        <li>その日に必要な持ち物を、予定から自動でリストにする</li>
         <li>持ち物をチェックして、忘れ物を防ぐ</li>
       </ul>
+      <p class="after-list">AIとカレンダーをMCPで連携させると、AIに頼むだけで予定がカレンダーに入り、そこから持ち物リストまで自動でそろいます。AIと組み合わせることで、さらに便利になるアプリです。</p>
     </div>
 
     <div class="block">
       <h3>見た目</h3>
-      <div class="shots one">
-        <figure class="shot"><div class="frame img"><img src="images/belongings.webp" alt="明日の予定がタグ付きで並び、下に持ち物のチェックリストが出ている画面" width="396" height="881" loading="lazy"></div><figcaption>予定と持ち物の画面</figcaption></figure>
+      <div class="shots two">
+        <figure class="shot"><div class="frame img"><img src="images/belongings.webp" alt="明日の予定がタグ付きで並び、下に持ち物のチェックリストが出ている画面" width="396" height="881" loading="lazy"></div><figcaption>予定の画面</figcaption></figure>
+        <figure class="shot"><div class="frame img"><img src="images/belongings-list.webp" alt="明日の持ち物が7つ並んだチェックリストの画面" width="396" height="882" loading="lazy"></div><figcaption>持ち物リストの画面</figcaption></figure>
       </div>
     </div>
   </div>
